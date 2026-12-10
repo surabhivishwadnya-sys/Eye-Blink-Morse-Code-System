@@ -56,13 +56,13 @@ Eye-Blink-Morse-Code-System/
 ## 📸 Sample Program Outputs
 
 ### Hello
-![Hello Output](assets/Hello.png)
+![Hello Output](assests/Hello.png)
 
 ### Good
-![Good Output](assets/Good.png)
+![Good Output](assests/Good.png)
 
 ### Morning
-![Morning Output](assets/Morning.png)
+![Morning Output](assests/Morning.png)
 
 ## 📖 Morse Code Reference Charts
 
