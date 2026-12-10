@@ -82,6 +82,16 @@ The following reference charts contain Morse code information used in the projec
 
 ## 👩‍💻 Developer
 
-**Surabhi R Vishwadnya**  
+**Surabhi R Vishwadnya**
+
 Electronics and Communication Engineering Student  
-[GitHub](https://github.com/surabhivishwadnya-sys) | [LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya/)
+SDM College of Engineering and Technology, Dharwad
+
+[LinkedIn](https://www.linkedin.com/in/surabhi-vishwadnya-4b8408380)
+
+---
+
+**Academic Project – Team Project**
+
+This project was developed as part of my academic curriculum at SDM College of Engineering and Technology, Dharwad, in collaboration with my team members.
+
