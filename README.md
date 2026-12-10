@@ -68,14 +68,8 @@ Eye-Blink-Morse-Code-System/
 
 The following reference charts contain Morse code information used in the project.
 
-### Alphabet Morse Code Table
+### Alphabet, Numerical, Symbol Morse Code Table
 ![Morse Code Alphabet Table](morse-code-reference/Table.png)
-
-### Numerical Morse Code
-![Numerical Morse Code](morse-code-reference/Numerical.png)
-
-### Morse Code Symbols
-![Morse Code Symbols](morse-code-reference/Symbol.png)
 
 ## ▶️ How to Run
 
